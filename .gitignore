@@ -1,0 +1,22 @@
+# Environment variables
+.env
+
+# Service account credentials
+service_account.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv
+
+# Mac
+.DS_Store
+
+# Excel files
+*.xlsx
+
+# Logs
+*.log
